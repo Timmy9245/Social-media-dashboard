@@ -1,0 +1,155 @@
+ *{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+img{
+    max-width: 100%;
+}
+body{
+    background-color: hsl(228, 28%, 20%);
+    display: flex;
+    flex-direction: column;
+    /* align-items: center; */
+    justify-content: center;
+    gap: 2rem;
+    padding: 2.5rem 5rem;
+    color: white;
+}
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+header div p{
+    color: hsl(230, 22%, 74%);
+}
+header div small{
+    color: hsl(230, 22%, 74%);
+}
+.theme{
+    display: flex;
+    gap: 0.5rem;
+    align-items: center;
+}
+.switch{
+    width: 50px;
+    height: 30px;
+    background-color: hsl(210, 79%, 56%);
+    border-radius: 15px;
+    display: flex;
+    align-items: center;
+    padding: 5px;
+    cursor: pointer;
+}
+.switch div{
+    width: 20px;
+    height: 20px;
+    background-color: hsl(228, 28%, 20%);
+    border-radius: 50%;
+}
+.overall{
+    display: flex;
+    gap: 1rem;
+    justify-content: space-between;
+    border-radius: 0.2rem;
+}
+.overall article{
+    background-color: hsl(232, 19%, 15%);
+    padding: 2rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    width: 50%;
+    align-items: center;
+    border-radius: 0.5rem;
+    cursor: pointer;
+}
+.overall article:hover{
+    background-color: hsl(228, 12%, 44%);
+}
+.overall article div{
+    display: flex;
+    gap: 0.8rem;
+}
+.countop{
+    font-size: 4.5rem;
+}
+.followers{
+    letter-spacing: 0.3rem;
+    color: hsl(230, 22%, 74%);
+}
+.overall article div:last-child:not(.down){
+    color: hsl(146, 68%, 55%);
+}
+.facebook{
+    border-top: 0.5rem hsl(208, 92%, 53%) solid;
+}
+.twitter{
+    border-top: 0.5rem hsl(203, 89%, 53%) solid;
+}
+.gradient{
+    background:linear-gradient(to right, hsl(37, 97%, 70%), hsl(5, 77%, 71%), hsl(329, 70%, 58%));
+    height: 10px;
+    width: 125%;
+    position: relative;
+    top: -32px;
+    border-radius: 10px 10px 0 0;
+}
+.youtube{
+    border-top: 0.5rem hsl(348, 97%, 39%) solid;
+}
+h1{
+    font-size: 4rem;
+}
+.breakdown{
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+.breakdown main{
+    display: flex;
+    gap: 1.5rem;
+}
+.breakdown main article{
+    background-color: hsl(232, 19%, 15%);
+    padding: 1rem;
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    width: 100%;
+    border-radius: 0.5rem;
+    cursor: pointer;
+}
+.breakdown main article:hover{
+    background-color: hsl(228, 12%, 44%);
+}
+.breakdown main article div{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+.breakdown main article div:last-child{
+    display: flex;
+    align-items: center;
+}
+.breakdown main article div p:not(.count){
+    color: hsl(230, 22%, 74%);
+}
+.count{
+    font-size: 2.5rem;
+    font-weight: bold;
+    /* color: white; */
+} 
+.up{
+    color: hsl(146, 68%, 55%);
+    font-size: 0.9rem;
+    display: flex;
+    gap: 0.5rem;
+}
+.down{
+    color: hsl(348, 97%, 39%);
+    font-size: 0.9rem;
+    display: flex;
+    gap: 0.5rem;
+}
