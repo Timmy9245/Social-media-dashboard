@@ -3,70 +3,60 @@
     padding: 0;
     box-sizing: border-box;
 }
-img{
-    max-width: 100%;
-}
 body{
-    background-color: hsl(228, 28%, 20%);
+    padding: 2rem;
+    background-color:hsl(230, 17%, 14%);
     display: flex;
     flex-direction: column;
-    /* align-items: center; */
-    justify-content: center;
     gap: 2rem;
-    padding: 2.5rem 5rem;
-    color: white;
 }
 header{
     display: flex;
-    justify-content: space-between;
-    align-items: center;
+    flex-direction: column;
 }
-header div p{
-    color: hsl(230, 22%, 74%);
-}
-header div small{
-    color: hsl(230, 22%, 74%);
+header .heading{
+    color: white;
+    padding: 0.2rem 0 1rem;
+    border-bottom: 1px solid red;
 }
 .theme{
+    color: white;
+    padding: 1rem 0;
     display: flex;
-    gap: 0.5rem;
-    align-items: center;
+    justify-content: space-between;
 }
 .switch{
-    width: 50px;
-    height: 30px;
-    background-color: hsl(210, 79%, 56%);
+    width: 60px;
+    height: 25px;
+    background-color: aqua;
     border-radius: 15px;
     display: flex;
     align-items: center;
-    padding: 5px;
-    cursor: pointer;
-}
-.switch div{
-    width: 20px;
-    height: 20px;
-    background-color: hsl(228, 28%, 20%);
-    border-radius: 50%;
+
+    div{
+        width: 20px;
+        height: 20px;
+        border-radius: 50%;
+        background-color: yellow;
+    }
 }
 .overall{
     display: flex;
+    flex-direction: column;
     gap: 1rem;
     justify-content: space-between;
     border-radius: 0.2rem;
 }
 .overall article{
-    background-color: hsl(232, 19%, 15%);
+    background-color: hsl(228, 28%, 20%);
     padding: 2rem;
     display: flex;
     flex-direction: column;
     gap: 1.5rem;
-    width: 50%;
+    width: 100%;
     align-items: center;
     border-radius: 0.5rem;
     cursor: pointer;
-}
-.overall article:hover{
-    background-color: hsl(228, 12%, 44%);
 }
 .overall article div{
     display: flex;
@@ -90,8 +80,8 @@ header div small{
 }
 .gradient{
     background:linear-gradient(to right, hsl(37, 97%, 70%), hsl(5, 77%, 71%), hsl(329, 70%, 58%));
-    height: 10px;
-    width: 125%;
+    height: 0.5rem;
+    width: 120%;
     position: relative;
     top: -32px;
     border-radius: 10px 10px 0 0;
@@ -109,10 +99,11 @@ h1{
 }
 .breakdown main{
     display: flex;
+    flex-direction: column;
     gap: 1.5rem;
 }
 .breakdown main article{
-    background-color: hsl(232, 19%, 15%);
+    background-color: hsl(228, 28%, 20%);
     padding: 1rem;
     display: flex;
     flex-direction: column;
@@ -152,4 +143,45 @@ h1{
     font-size: 0.9rem;
     display: flex;
     gap: 0.5rem;
+}
+@media screen and (min-width:768px) {
+    body{
+        background-color: deeppink;
+    }
+    header{
+        flex-direction: row;
+        justify-content: space-between;
+    }
+    header .heading{
+        border-bottom: none;
+    }
+    .overall{
+        flex-direction: row;
+        /* overflow: hidden; */
+        /* flex-wrap: wrap;
+        background-color: yellowgreen; */
+    }
+    .overall article{
+        padding: none;
+        align-items: center;
+        justify-content: center;
+
+    }
+    .breakdown main{
+        flex-direction: row;
+    }
+}
+@media screen and (min-width:992px) {
+    body{
+        background-color: purple;
+    }
+    header{
+        flex-direction: row;
+    }
+    header .heading{
+        border-bottom: none;
+    }
+    .gradient{
+    width: 128%;
+    }
 }
